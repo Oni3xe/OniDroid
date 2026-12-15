@@ -33,18 +33,19 @@ The apps are offline-first and collect no data, not even crash reports. The code
 <tr>
 <td valign="top">
 <a href="https://github.com/Oni3xe/ChromeKit"><strong>ChromeKit</strong></a> <sub>Build your own cyber-themed apps.</sub><br>
+<a href="https://github.com/Oni3xe/OniLauncher"><strong>OniLauncher</strong></a> <sub>A fast, minimal Android launcher with a cyberpunk HUD look.</sub><br>
 <a href="https://github.com/Oni3xe/OniKeyboard"><strong>OniKeyboard</strong></a> <sub>Keyboard with an English dictionary and clip.</sub><br>
 <a href="https://github.com/Oni3xe/OniCalc"><strong>OniCalc</strong></a> <sub>Calculator.</sub><br>
 <a href="https://github.com/Oni3xe/OniSMS"><strong>OniSMS</strong></a> <sub>Messaging with image support. No notifications yet.</sub><br>
 <a href="https://github.com/Oni3xe/OniDocs"><strong>OniDocs</strong></a> <sub>Ultra-fast file explorer, inspired by Yazi.</sub><br>
 <a href="https://github.com/Oni3xe/OniFit"><strong>OniFit</strong></a> <sub>Detailed gym log and workout companion.</sub><br>
-<a href="https://github.com/Oni3xe/OniTracker"><strong>OniTracker</strong></a> <sub>Complete calendar with tasks and multiple views.</sub>
+<a href="https://github.com/Oni3xe/OniTracker"><strong>OniTracker</strong></a> <sub>Complete calendar with tasks and multiple views.</sub><br>
+<a href="https://github.com/Oni3xe/OniPlayer"><strong>OniPlayer</strong></a> <sub>Fully featured offline music player.</sub><br>
+<a href="https://github.com/Oni3xe/OniNotes"><strong>OniNotes</strong></a> <sub>Simple note taking.</sub>
 </td>
 <td valign="top">
 <strong>OniMaps</strong> <sub>Offline cyberpunk navigation.</sub><br>
 <strong>OniTube</strong> <sub>Simple YouTube client.</sub><br>
-<strong>OniPlayer</strong> <sub>Fully featured offline music player.</sub><br>
-<strong>OniNotes</strong> <sub>Simple note taking.</sub><br>
 <strong>OniShell</strong> <sub>Fully themed SSH client.</sub><br>
 <strong>OniDex</strong> <sub>Contacts manager.</sub><br>
 <strong>OniPhone</strong> <sub>Fully themed phone app.</sub>
